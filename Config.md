@@ -4,7 +4,7 @@ Config
 Config Options
  Description
  
-Desktop Config Contains the path for the background of Bridge WMS. Also contains the nicelabel path and max records. 
+Desktop Config Contains the path for the background of software. Also contains the nicelabel path and max records. 
 [Handheld Config](https://github.com/HTML/HandheldConfig/HandheldConfig.htm) Configuration Settings for the scanners. This also is where devices can be activated and named. 
 [Global Config](https://github.com/HTML/GlobalConfigHelp.htm) Configuration settings for the entire system. 
 [Manage Users](https://github.com/HTML/ManageUsersHelp.htm) Create users and edit permissions. 
