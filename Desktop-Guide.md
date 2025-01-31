@@ -4,7 +4,7 @@
 Manager
  Description
  
-[Config](https://github.com/HTML/Config.htm) Shows the configuration options.  
+[Config](https://github.com/AlexS-work-mjm/doc-test/wiki/Config) Shows the configuration options.  
 
 [Stock Manager](https://github.com/HTML/StockManager/StockManager.htm) Shows stock locations and quantities.  
 
